@@ -1,0 +1,35 @@
+{
+    "locations":
+    [
+        {
+            "id": 1,
+            "name": "Dubai Mall",
+            "location":
+            {
+                "latitude": 25.197476,
+                "longitude": 55.279744
+            },
+            "type": "Mall"
+        },
+        {
+            "id": 2,
+            "name": "IMG World",
+            "location":
+            {
+                "latitude": 25.082744,
+                "longitude": 55.319680
+            },
+            "type": "Park"
+        },
+        {
+            "id": 3,
+            "name": "Burj Al Arab",
+            "location":
+            {
+                "latitude": 25.141030,
+                "longitude": 55.185702
+            },
+            "type": "Hotel"
+        }
+    ]
+}
